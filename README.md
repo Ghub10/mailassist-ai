@@ -118,3 +118,4 @@ emailassistant/
     utils/        Prompts, email parsing, local storage
 docs/             The original product notes: requirements, design system, test plan
 ```
+
